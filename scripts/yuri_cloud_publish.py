@@ -96,7 +96,6 @@ PAGE_TPL = '''<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <title>奉仕用美少女アンドロイド「ユリ」 第{n}話 — サルベド漫画</title>
 <link rel="stylesheet" href="style.css?v=13">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4654447730346692" crossorigin="anonymous"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E6JYMJBJDL"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-E6JYMJBJDL");</script>
 </head>
